@@ -1,6 +1,15 @@
-BOT_TOKEN = "8510874992:AAGvUKIJEVqdUPsfg3Ym8DjnoUUuVlPNUc0"
-ADMIN_IDS = [8480810553]  # O'zingizning Telegram ID raqamingizni yozing
-DB_NAME = "rpg_world.db"
+import os
+
+# Set BOT_TOKEN in the hosting provider's environment/secrets settings.
+BOT_TOKEN = os.getenv("BOT_TOKEN", "").strip()
+
+_admin_ids = os.getenv("ADMIN_IDS", "8480810553")
+try:
+    ADMIN_IDS = [int(value.strip()) for value in _admin_ids.split(",") if value.strip()]
+except ValueError as exc:
+    raise ValueError("ADMIN_IDS must be a comma-separated list of Telegram numeric IDs") from exc
+
+DB_NAME = os.getenv("DB_NAME", "rpg_world.db")
 
 START_HP = 100
 START_ATK = 10
