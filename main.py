@@ -7,7 +7,8 @@ from handlers.game_handlers import register_handlers
 
 def main():
     init_db()
-    bot = telebot.TeleBot(8510874992:AAGvUKIJEVqdUPsfg3Ym8DjnoUUuVlPNUc0)
+    bot = telebot.TeleBot(BOT_TOKEN)
+    
     register_admin_handlers(bot)
     register_handlers(bot)
     print("RPG Bot + Admin Panel muvaffaqiyatli ishga tushdi!")
