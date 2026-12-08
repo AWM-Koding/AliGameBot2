@@ -1,5 +1,5 @@
-BOT_TOKEN = "BU_YERGA_BOT_TOKENINGIZNI_QOYING"
-ADMIN_IDS = [123456789]  # O'zingizning Telegram ID raqamingizni yozing
+BOT_TOKEN = "8510874992:AAGvUKIJEVqdUPsfg3Ym8DjnoUUuVlPNUc0"
+ADMIN_IDS = [8480810553]  # O'zingizning Telegram ID raqamingizni yozing
 DB_NAME = "rpg_world.db"
 
 START_HP = 100
